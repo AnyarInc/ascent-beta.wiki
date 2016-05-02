@@ -1,4 +1,4 @@
-Understanding Ascent's phases is vital to properly building models and obtaining a correct solution.
+Understanding Ascent's simulation phases is vital to building complex models and realizing the architecture's full potential..
 
 ![](../wiki/images/SimulationLoop.PNG)
 
@@ -18,19 +18,19 @@ Ordering is handled within phases, so there is no need for an update0(), update1
 ### Module/Simulation Phases:
 
 #### init
-The initialization phase is only designed to be called once automatically on a module, even if a simulation stops and then runs again.
+The initialization phase is only called once per module, even if a simulation stops and then runs again.
 
 Ordering: init() is automatically run when a module is accessed, so module parameters can only be accessed after initialization.
 
 Use: To initialize modules, variables, linking order, etc.
 
 #### update
-Called every kpass internal step (e.g. called four times for a 4th order Runge Kutta integrator) and before the integrator has propagated variable states.
+Called every internal step (e.g. called four times for a 4th order Runge Kutta integrator) and before the integrator has propagated variable states.
 
 Ordering: By default update() will be called like init(), enforcing post evaluation access.
 However, if the runBefore() method is applied to any other modules, then pre evaluation access is enforced with respect to those modules.
 
-Use: Its foremost use in integration is to handle derivative computations. Discrete parameters can be set within an "if (sample())" block.
+Use: Its foremost use in integration is to handle derivative computations. Discrete parameters can be set within an `if (sample())` block.
 
 #### postcalc
 Runs once per full integration step and after states have been propagated by the integrator.
@@ -59,3 +59,6 @@ Called at the end of every internal integration pass (kpass).
 Ordering: Enforces post evaluation access.
 
 Use: Reset module variables in order to support multiple drivers affecting the same variable.
+
+#### Tracking
+A tracked variable's states are recorded after report() has been called for all modules in the simulator. This ensures that data is recorded at the end of every integration step and even computations that occur in report() are saved.

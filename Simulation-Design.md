@@ -1,14 +1,11 @@
-This section describes simulation design theories and applications for which Ascent was developed, or which work well with Ascent.
-
 _Note: When speaking of modules and handling modules, the following commentary assumes that the handling is performed via Link container classes unless otherwise stated._
 
 ### Variables:
-At the core of clean, understandable, simulation code is breaking variables into small, critically associated groups. Classes with large numbers of variables or with widely unrelated variables is a sign of poor design. Variable names should also be easily understandable or follow well known scientific conventions.
+At the core of clean, understandable, simulation code is separating variables into small, critically associated groups. Classes with large numbers of variables or with widely unrelated variables is a sign of poor design. Variable names should also be easily understandable or follow well known scientific conventions.
 
-### Modules as Systems:
-If modules are all individually connected, then simply connecting a large simulation of modules can become a challenge, because errors can occur if modules aren't properly linked. To simplify simulation design and reduce the number of required connections it is a good practice to create systems. 
-
-A system in its simplest form is a module that contains a number of other modules. For example, in the design of an aerospace vehicle, the vehicle may be composed of a large number of modules. Instead of having a sensor module directly access a number of aerospace modules, it can link only to the vehicle and access all the required modules through the vehicle (e.g. `vehicle->gps->position`).
+### Tracking
+Use `cmtVar(x);` (sets variable x to have associated string: "x")  
+**Important: Only call `cmtVar(x);` on variables within the module that instantiates them. This is because the internal tracker stores a pointer to the variable, which will become invalid if the module owning the variable is deleted.**
 
 ### Adding Modules During Simulation:
 When adding modules during a simulation it is usually an error to add them during the middle of an `update()` call. This is because `update()` is often called multiple times in a given step.
