@@ -18,7 +18,7 @@ If the ordering is to be fully dynamic then the edges are discovered and not kno
 #### Why is there a need for postcalc?
 Given that discrete variables can be handled in an `if (sample())` block within update(), it may seem that postcalc() is unnecessary. However, if accumulated values must be handled post integration, then discrete computations within the update() method won't work, because reset() has been called. Another reason for postcalc() is to allow post integration computations that should end the situation, thus allowing check() to be called at the proper time step and not a step late.
 
-#### Why have both check() and postcalc() methods?
+#### Why have both check and postcalc methods?
 The need for check() comes from the fact that links in postcalc() may alter another module's parameters after another module's postcalc phase has been run, which invalidates proper checking for stopping the simulation.
 The check() function garuntees that all access is from other modules whose check() functions have already been run.
 
