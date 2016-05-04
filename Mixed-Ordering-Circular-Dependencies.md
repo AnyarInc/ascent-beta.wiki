@@ -21,6 +21,6 @@ resultant ordering `B, A, C`
 Here's the problem: our access ordering specified that B must run before A and after C, but then we added another condition that said A must run before C.  
 `A, B, C` fails because B must run before A  
 `B, A, C` fails because B must run after C  
-We can't make B run before A and after C.
+We can't satisfy all the conditions.
 
-Yet, 
+Yet, this convoluted ordering that we tried to define still runs.
