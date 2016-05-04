@@ -15,4 +15,4 @@ resultant ordering `C, B, A`
 ##### Example 2: Mixed Ordering Circular Dependecy
 `A <- B <- C`  
 `A->runBefore(C)`  
-resultant ordering `B, A, C`  
+resultant ordering `B, A, C`  CIRCULAR DEPENDENCY ISN'T CAUGHT
