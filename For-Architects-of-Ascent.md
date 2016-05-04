@@ -28,6 +28,9 @@ First, pointers and references are bad because modules can be destroyed, so the 
 Secondly, automatic storage is dangerous and limiting, because the data might not be stored right after variables have been updated and operations could be performed before push_back was automatically called.
 Hence, these classes are meant to have variable information pushed back manually within a Ascent module's phases.
 
+#### Why no track("dt") handling?
+The time step can easily be determined from the recorded time history. We don't want to encourage wasted memory costs due to keeping track of the time step when it can be computed. If the time step history is really necessary, then the user can easily setup their own tracking within report dt_hist.push_back(t - t_previous).
+
 ### [Internal Optimizations](../wiki/Internal-Optimizations)  
 
 #### Coding Guidelines and Tips:
