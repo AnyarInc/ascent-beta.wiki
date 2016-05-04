@@ -4,7 +4,7 @@ Ascent will catch circular dependencies that are associated with access ordering
 
 Syntax: `A <- B` A accesses B, which means B must run before A  
 
-#### Example 1:
+##### Example 1:
 `A <- B <- C <- A`  
 This kind of circular dependency is caught by Ascent, because the chain specifies that C must run before A, but then C accesses A, which would demand C running before A.  
 
