@@ -1,0 +1,1 @@
+In order for Ascent to have faster automatic ordering, and in order to decouple pre-computational ordering, Ascent won't catch chained circular dependencies.
