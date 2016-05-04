@@ -16,4 +16,11 @@ resultant ordering `C, B, A`
 `A <- B <- C`  
 `A->runBefore(C)`  
 resultant ordering `B, A, C`  
-CIRCULAR DEPENDENCY ISN'T CAUGHT
+CIRCULAR DEPENDENCY ISN'T CAUGHT  
+
+Here's the problem: our access ordering specified that B must run before A and after C, but then we added another condition that said A must run before C.  
+`A, B, C` fails because B must run before A  
+`B, A, C` fails because B must run after C  
+We can't make B run before A and after C.
+
+Yet, 
