@@ -19,4 +19,4 @@ Here you'll find straightforward documentation on how to use Ascent and some of 
 #### [Sampling and Events](wiki/Events)
 #### [Storing Modules](wiki/Storing-Modules)
 #### [Selecting an Integration Algorithm](wiki/Selecting-an-Integration-Algorithm)
-#### [Selecting an Integration Algorithm](wiki/Avoiding-Chained-Circular-Dependencies)
+#### [Chained Circular Dependencies](wiki/Avoiding-Chained-Circular-Dependencies)
