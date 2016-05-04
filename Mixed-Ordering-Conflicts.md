@@ -4,7 +4,7 @@ Ascent does catch circular dependencies that are associated with access level or
 
 Syntax: `A <- B` A accesses B, which means B must run before A  
 
-#### Example 1:
+#### Example 1: Circular Dependency
 `A <- B <- C <- A`  
 This kind of circular dependency is caught by Ascent, because the chain specifies that C must run before A, but then C accesses A, which would demand C running before A.  
 
@@ -12,7 +12,7 @@ To fix Example 1:
 add `C->runBefore(A)`  
 resultant ordering `C, B, A`
 
-#### Example 2: Mixed Ordering Circular Dependecy
+#### Example 2: Mixed Ordering Constraint Conflicts
 `A <- B <- C`  
 `A->runBefore(C)`  
 resultant ordering `B, A, C`  
