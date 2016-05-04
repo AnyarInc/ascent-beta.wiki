@@ -11,3 +11,8 @@ This kind of circular dependency is caught by Ascent, because the chain specifie
 To fix Example 1:  
 add `C->runBefore(A)`  
 resultant ordering `C, B, A`
+
+##### Example 2: Mixed Ordering Circular Dependecy
+`A <- B <- C`  
+`A->runBefore(C)`  
+resultant ordering `B, A, C`  
