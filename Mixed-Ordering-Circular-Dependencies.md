@@ -23,4 +23,4 @@ Here's the problem: our access ordering specified that B must run before A and a
 `B, A, C` fails because B must run after C  
 We can't satisfy all the conditions.
 
-Yet, this convoluted ordering that we tried to define still runs. :8ball: 
+Yet, this convoluted ordering still runs. :grimacing:
