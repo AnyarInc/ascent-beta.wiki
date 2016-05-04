@@ -24,3 +24,6 @@ Here's the problem: our access ordering specified that B must run before A and a
 We can't satisfy all the conditions.
 
 Yet, this convoluted ordering still runs. :grimacing:
+
+##### So what's the takeaway?
+Be careful when using runBefore. The concept of driving modules using runBefore is really powerful, but not as safe as just allowing Ascent to order everything via how modules are accessed (access level ordering).
