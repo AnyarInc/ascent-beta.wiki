@@ -10,4 +10,4 @@ This kind of circular dependency is caught by Ascent, because the chain specifie
 
 To fix Example 1:  
 add `C->runBefore(A)`  
-run ordering `C, B, A`
+resultant ordering `C, B, A`
