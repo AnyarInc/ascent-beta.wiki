@@ -9,7 +9,6 @@
 - **RTAM3** - Real Time Adam's Moulton 3rd Order Predictor Corrector (2 pass)
 - **RTAM4** - Real Time Adam's Moulton 4th Order Predictor Corrector (2 pass)
 - **PC233** - Real Time Predictor Corrector 3rd Order (3 pass)  
-_PC233 (P-2/PC-3/C-3) has the same error coefficient as P-3/PC-3/C-3 predictor corrector, but is more stable_
 
 Paper for Real Time integration algorithms:  
 [R.M. Howe. A new family of real-time predictor-corrector integration algorithms. The University of Michigan. September 1991.](../wiki/documents/A new family of real-time predictor-corrector integration algorithms.pdf)  
