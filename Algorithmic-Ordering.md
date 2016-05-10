@@ -27,6 +27,8 @@ Ascent will automatically catch circular ordering dependencies. The simulation w
 The Link container ensures proper ordering, but it doesn't maintain connections. Rather, connections are stored within the modules themselves.
 This means that when a module is shared, its ordering is also shared.
 
+>
+
 **Note on Post-Computation Ordering**  
 While post-computation ordering ensures that the module being accessed has had it's phase method called, it does not guarantee that the module's parameters will not change during the given phase.
 This is because post-computation access allows the manipulation of a module after it's phase method has been called.
