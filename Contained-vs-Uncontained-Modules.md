@@ -6,7 +6,7 @@ A contained module: `Link<Spring> spring(0);`
 
 An uncontained module: `Spring spring(0);`
 
-Link always ensures proper ordering upon access, unlike uncontained modules.  
+`Link` always ensures proper ordering upon access, unlike uncontained modules.  
 However, uncontained modules can be properly ordered in two ways:
    1. If the uncontained module is owned by a contained module, the contained module can directly call the uncontained module's phase methods, thus defining ordering (i.e. ContainedModule::update() can call SingleInstance::update()).
    2. The runBefore() method works with uncontained modules, thus defining ordering of phase computations, but not of variable access.
