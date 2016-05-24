@@ -1,6 +1,7 @@
 _All methods referred to below belong to asc::Module._
 #### Stopping due to an error
-Example: `error("Divide by zero in Body module.");`
+Example  
+`error("Divide by zero in Body module.");`
 
 Using `error()` will end the simulation loop as soon as possible, the error will be saved along with any other errors that occur before the simulation ends. A list of errors can be retrieved using the `error()` method. The method `error()` always returns false.
 
