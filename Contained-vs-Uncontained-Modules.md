@@ -2,7 +2,7 @@
 Nearly all simulation design can be accomplished with contained modules.**
 
 A contained module: `Link<Spring> spring(0);`  
-`Spring` is the type, `spring` is the instance, and `(0)` indicates the simulator number.
+`Spring` is the type, `spring` is the instance, and `0` indicates the simulator number.
 
 An uncontained module: `Spring spring(0);`
 
