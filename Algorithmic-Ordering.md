@@ -12,7 +12,19 @@ Modules can be uncontained (not within Link), but these shouldn't be directly ac
 
 ### Dynamic, Inter-Pass, Access-Level Ordering
 The order that modules, methods, and even lines of code are evaluated is never required to be fixed, meaning case statements within module phase method calls (e.g. init(), update(), ...) can change how the simulation is run.
-This may occur at the integration internal pass (kpass) level.
+This may occur at the integration internal pass level.
+
+Example:
+```
+asc::Link<A> a;
+asc::Link<B> b;
+
+if (x > 2.5)
+   a->var = x;
+else
+   b->var = x;
+```
+This is a contrived example, but in this case, `b` would be evaluated before `a` if x is greater than 2.5. Otherwise, `a` would be evaluated first. (Assuming that the module implementing this code is run first and more complex ordering isn't handled.)
 
 ### Default Post-Computation Ordering
 By default, modules will be forced to access from updated (phase-computed) modules. So, the user only needs specify if one module must run before another module, never that it must run after.
