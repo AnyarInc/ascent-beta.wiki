@@ -24,7 +24,7 @@ if (x > 2.5)
 else
    b->var = x;
 ```
-This is a contrived example, but in this case, `b` would be evaluated before `a` if x is greater than 2.5. Otherwise, `a` would be evaluated first. (Assuming that the module implementing this code is run first and more complex ordering isn't handled.)
+This is a contrived example, but in this case, `a` would be evaluated before `b` if x is greater than 2.5. Otherwise, `b` would be evaluated first. _Assuming that the module implementing this code is run first and more complex ordering isn't handled._
 
 ### Default Post-Computation Ordering
 By default, modules will be forced to access from updated (phase-computed) modules. So, the user only needs specify if one module must run before another module, never that it must run after.
