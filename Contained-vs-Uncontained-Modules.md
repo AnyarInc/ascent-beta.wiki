@@ -1,4 +1,4 @@
-**If you are confused about module ordering or contained vs uncontained modules, then just use the Link container to contain all instances of modules.
+**If you are confused about module ordering or contained vs uncontained modules, then just use the `Link` container to contain all instances of modules.
 Nearly all simulation design can be done with contained modules.**
 
 A contained module: `Link<Spring> spring(0);`  
