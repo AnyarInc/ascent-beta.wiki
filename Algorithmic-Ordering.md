@@ -14,7 +14,7 @@ Modules can be uncontained (not within Link), but these shouldn't be directly ac
 The order that modules, methods, and even lines of code are evaluated is never required to be fixed, meaning case statements within module phase method calls (e.g. init(), update(), ...) can change how the simulation is run.
 This may occur at the integration internal pass level.
 
-Example:
+Example
 ```
 asc::Link<A> a;
 asc::Link<B> b;
@@ -36,7 +36,7 @@ Though modules contained in Link are by default post-computation accessed, they 
 Ascent will automatically catch circular ordering dependencies. The simulation will be stopped when one occurs and an error will be printed.
 
 ### Module Level Connections
-The Link container ensures proper ordering, but it doesn't maintain connections. Rather, connections are stored within the modules themselves.
+The Link container ensures proper ordering, but it doesn't maintain `runBefore` connections. Rather, connections are stored within the modules themselves.
 This means that when a module is shared, its ordering is also shared.
 
 ***
