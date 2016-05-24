@@ -5,7 +5,7 @@ Ascent was originally started as an extension of the open source C++ Model Devel
 
 No code from the original C++ Model Developer is used in Ascent, yet some of the simulation design theory from the original C++ Model Developer was instrumental in the design of Ascent. Specifically, phase-based solving of differential equations with asynchronous sampling and event scheduling.
 
-The following C++ Model Developer documentation is useful in understanding some of the simulation theory behind Ascent. Yet, keep in mind that the C++ Model Developer architecture is severely limited compared to Ascent's capabilities (e.g. using modules as drivers, inter phase algorithmic ordering, automatic module ordering, dynamic behavior, pre and post computation handling, variable tracking, and more).
+The linked C++ Model Developer documentation is useful in understanding some of the simulation theory behind Ascent. Yet, keep in mind that the C++ Model Developer architecture is severely limited compared to Ascent's capabilities (e.g. using modules as drivers, inter phase algorithmic ordering, automatic module ordering, dynamic behavior, pre and post computation handling, variable tracking, and more).
 
 #### Integration:
 ##### Real time predictor-corrector integration algorithms:
