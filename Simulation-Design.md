@@ -4,13 +4,13 @@ _Note: When speaking of modules and handling modules, the following commentary a
 At the core of clean, understandable, simulation code is separating variables into small, critically associated groups. Classes with large numbers of variables or with widely unrelated variables is a sign of poor design. Variable names should also be easily understandable or follow well known scientific conventions.
 
 ### Tracking
-Use `cmtVar(x);` (sets variable x to have associated string: "x")  
+Use `ascVar(x);` (sets variable x to have associated string: "x")  
 **Important: Only call `cmtVar(x);` on variables within the module that instantiates them. This is because the internal tracker stores a pointer to the variable, which will become invalid if the module owning the variable is deleted.**
 
-### Adding Modules During Simulation:
+### Adding Modules During Simulation
 When adding modules during a simulation it is usually an error to add them during the middle of an `update()` call. This is because `update()` is often called multiple times in a given step.
 
-### Modules As Simulators:
+### Modules As Simulators
 Every module can perform as a simulator, allowing straightforward testing of single modules while allowing them to be implemented in larger systems and across projects without changing any code.
 
 ### Protecting Module Manipulation
