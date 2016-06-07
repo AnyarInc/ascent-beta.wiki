@@ -8,7 +8,7 @@ No code from the original C++ Model Developer is used in Ascent, yet some of the
 The linked C++ Model Developer documentation is useful in understanding some of the simulation theory behind Ascent. Yet, keep in mind that the C++ Model Developer architecture is severely limited compared to Ascent's capabilities (e.g. using modules as drivers, inter phase algorithmic ordering, automatic module ordering, dynamic behavior, pre and post computation handling, variable tracking, and more).
 
 ### Integration
-#### Real time predictor-corrector integration algorithms:
+#### Real time predictor-corrector integration algorithms
 [R.M. Howe. A new family of real-time predictor-corrector integration algorithms. The University of Michigan. September 1991.](../wiki/documents/A new family of real-time predictor-corrector integration algorithms.pdf)  
 Ascent integrators adapted from paper:
 - Real Time Adams Moulton: asc::RTAM2, asc::RTAM3, asc::RTAM4
