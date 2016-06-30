@@ -36,14 +36,14 @@ Use DOPRI87 (Dormand Prince 87) for high accuracy or large time steps. Even with
 ### Highly Discontinuous Problems
 Highly discontinuous problems are best solved with constant time step integration schemes that do not rely on past state information. For example, RK4 (Runge Kutta 4th Order), RKMM (Runge Kutta Merson's Method), or DOPRI87 (Dormand Prince 87) with constant time stepping.
 
-### Adaptive time stepping
+### Adaptive Time Stepping
 The DOPRI87 and DOPRI45 integrators allow adaptive time stepping, which is ideal if a tolerance is desired, but the user doesn't have a requirement for the output sampling rate.
 
 _Integration tolerances can be set on a state by state basis._
 
 ***
 
-#### Note Concerning Numerical Integration In General
+#### Note concerning numerical integration in general
 Integrators can see invalid states (e.g. perhaps negative states are known to be nonsense) during evaluation of intermediate steps even if the final solution never shows these states.
 So, discontinuous activity for invalid regions may not show up when the solution is graphed, but may be invisibly corrupting the simulation.
 In other words, do not assume your simulation ran correctly simply because the final result exists within a valid region. Variables need to be checked if boundaries are critical.
