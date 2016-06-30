@@ -18,7 +18,7 @@ Snippet of Statistics example:
 
 The Tester class is a module with a variable x. The `addManipulator()` method makes the Tester class own a std::shared_ptr to the stats::Normal module and sets up ordering such that the Normal distribution module will run before Tester.
 
-Manipulators can only be designed to run before the module they are manipulating, so they will only properly work with algorithms in their update() and/or postcalc() methods.
+Manipulators can only be designed to run before the module they are manipulating, so they will only have fully defined ordering with algorithms in their update() and/or postcalc() methods. If asynchronous ordering is acceptable, implementing other phase methods in the manipulator can be fine.
 
 ### Why use manipulators if they have so many limitations?
 - They allow driving modules (manipulators) to be deleted when the module they are manipulating is destroyed.
