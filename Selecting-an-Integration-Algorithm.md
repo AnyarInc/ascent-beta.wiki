@@ -43,9 +43,9 @@ Integration tolerances can be set on a state by state basis.
 
 `addIntegrator(position, velocity, 1.0e-4);`
 
-This integration tolerance 1.0e-4 will only be applied to the integration of velocity to position.
+This integration tolerance of 1.0e-4 will only be applied to the integration of velocity to position.
 
-To set the integration tolerance for an entire simulator/integrator call:
+To set the integration tolerance for an entire simulator/integrator:
 `asc::integrationTolerance(0, 1.0e-4);`
 
 ***
