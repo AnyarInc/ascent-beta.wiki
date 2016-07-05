@@ -39,7 +39,7 @@ Highly discontinuous problems are best solved with constant time step integratio
 ### Adaptive Time Stepping
 The DOPRI87 and DOPRI45 integrators allow adaptive time stepping, which is ideal if a tolerance is desired, but the user doesn't have a requirement for the output sampling rate.
 
-#### Integration tolerances can be set on a state by state basis.
+##### Integration tolerances can be set on a state by state basis.
 
 `addIntegrator(position, velocity, 1.0e-4);`
 > This integration tolerance 1.0e-4 will only be applied to the integration of velocity to position.
