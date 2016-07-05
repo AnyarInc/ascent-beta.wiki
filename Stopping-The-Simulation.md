@@ -10,6 +10,10 @@ Use the method `stopSimulation()` to cause the simulation to be stopped at the e
 #### Complex simulation stopping
 Any module in Ascent can be used as a stopper for its simulator. This allows complex simulation stopping via the `addStopper()` method.
 
+Each Module has a Boolean named stop, which when set to `true` will cause the simulation to stop if it is set as a stopper by the addStopper method.
+
+If multiple modules are added to the addStopper method, then the simulation won't stop until all the modules' stop flags have been set to true.
+
 Example  
 EXAMPLE TO BE ADDED
 
