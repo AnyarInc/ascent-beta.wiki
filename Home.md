@@ -2,7 +2,7 @@
 Here you'll find straightforward documentation on how to use Ascent and some of the simulation theory behind the architecture.
 
 ### [Examples](http://anyarinc.github.io/ascent/examples.html)
-#### [Example Code Repository](https://github.com/Ascent-Community/ascent-examples)
+#### [Example Code Repository](https://github.com/Ascent-Community/ascent-examples) (included in Ascent)
 
 ### Getting Started
 #### [Simulation Loop](wiki/Simulation-Loop)
