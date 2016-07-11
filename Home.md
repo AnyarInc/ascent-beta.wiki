@@ -13,8 +13,7 @@ Here you'll find straightforward documentation on how to use Ascent and some of 
 #### [Contained vs Uncontained Modules](wiki/Contained-vs-Uncontained-Modules)
 ####[FAQ](wiki/FAQ)
 
-***
-
+### Scripting
 ####[Scripting Cheatsheet](wiki/Scripting-Cheatsheet)
 
 ### More Advanced Topics
