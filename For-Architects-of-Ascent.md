@@ -31,6 +31,9 @@ Hence, these classes are meant to have variable information pushed back manually
 #### Why no track("dt") handling?
 The time step can easily be determined from the recorded time history. We don't want to encourage wasted memory costs due to keeping track of the time step when it can be computed. If the time step history is really necessary, then the user can easily setup their own tracking within report `dt_hist.push_back(t - t_previous)`.
 
+#### Why require a sim number and force a more complex constructor?
+Simulator numbers (size_t sim) are used to separate integration algorithms. It is essential to know what simulator a module belongs to. Does this need to occur at construction? Couldn't modules be applied to a simulator and be passed back and forth between simulators? This would require a means of transferring state information across integration schemes, and somewhere data would have to be thrown out. There is no formal method of swapping states and a careful and detailed approach would have to be formulated for this to work in a straightforward manner. Furthermore, the goal is to hide the simulator from the user, so that they aren't interacting with a simulator and managing modules within it. This does place a limitation on module handling across simulators, but it simplifies use.
+
 ### [Internal Optimizations](../wiki/Internal-Optimizations)  
 
 #### Coding Guidelines and Tips:
