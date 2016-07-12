@@ -42,6 +42,9 @@ var x = Vector3d(0.0, 1.0, 2.0);
 - dot (dot product)
 - cross (cross product)
 
+#### Example
+var result = vec0.cross(vec1);
+
 ### Matrices
 - MatrixXd
 
