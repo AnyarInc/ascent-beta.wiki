@@ -44,4 +44,4 @@ If using it++->function_call() has the potential to remove other elements from t
 This is why Ascent has its own DynamicMap, which delays erasing modoules until a separate erase() method is called after looping.
 
 ##### Eigen Library
-Don't use the auto keyword with Eigen types (see Eigen documentation), unless you really know what you're doing.
+Don't use the auto keyword with Eigen types ([see Eigen documentation](https://eigen.tuxfamily.org/dox/TopicPitfalls.html)), unless you really know what you're doing.
