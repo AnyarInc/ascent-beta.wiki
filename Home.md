@@ -10,6 +10,7 @@ Here you'll find straightforward documentation on how to use Ascent and some of 
 #### [Algorithmic Ordering](wiki/Algorithmic-Ordering)
 #### [Simulation Design](wiki/Simulation-Design)
 #### [Stopping The Simulation](wiki/Stopping-The-Simulation)
+#### [Error Handling](wiki/Error-Handling)
 #### [Contained vs Uncontained Modules](wiki/Contained-vs-Uncontained-Modules)
 ####[FAQ](wiki/FAQ)
 
