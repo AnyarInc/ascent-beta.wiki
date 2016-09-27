@@ -5,7 +5,7 @@
 - **Fast running**: insofar as to not sacrifice dynamic behavior.
 - **Generic**: use templates where possible.
 - **Modular**: modules should be easily reused and extensible.
-- Supports multi-threading at multiple levels of simulation.
+- **Multithreading**: Supports multi-threading at multiple levels of simulation.
 - **Dynamic**: must support dynamic simulation with respect to module additions, deletions, linking, and ordering. And, dynamic behavior must behave properly with numerical integration.
 - **Hides simulation design assistance**: the main focus of the Ascent core is to add improvements that do not require user implementation or that reduce user coding. The aim is not to produce a mountain of tools and options, which add complexity.
 - For algorithms, include them in a manner that interfaces best with the Ascent architecture and which are as generic as possible. Specific application algorithms should be in separate [Ascent-Community](https://github.com/Ascent-Community) repositories.
